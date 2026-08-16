@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda Estela & Andrés - 3 de Julio de 2027</title>
+    <!-- Fuentes Elegantes de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* Variables de estilo para personalización fácil */
+        :root {
+            --bg-primary: #faf7f2;
+            --bg-card: #ffffff;
+            --text-dark: #2c2a29;
+            --text-muted: #6e6a66;
+            --accent-gold: #c5a059;
+            --accent-gold-light: #e8d3a7;
+            --accent-gold-dark: #9e7b39;
+            --border-color: #eae3d2;
+            --font-script: 'Great Vibes', cursive;
+            --font-serif: 'Cormorant Garamond', serif;
+            --font-sans: 'Montserrat', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-dark);
+            font-family: var(--font-sans);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Marcos y decoraciones */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 60px 20px;
+            background: radial-gradient(circle, rgba(255,255,255,0.9) 0%, rgba(250,247,242,0.95) 100%), 
+                        url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            position: relative;
+        }
+
+        .hero-border {
+            border: 1px solid var(--accent-gold);
+            padding: 50px 30px;
+            border-radius: 8px;
+            position: relative;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            max-width: 700px;
+            width: 100%;
+        }
+
+        .hero-border::before, .hero-border::after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            border: 2px solid var(--accent-gold);
+        }
+
+        .hero-border::before { top: 8px; left: 8px; border-right: none; border-bottom: none; }
+        .hero-border::after { bottom: 8px; right: 8px; border-left: none; border-top: none; }
+
+        .sub-heading {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: var(--accent-gold-dark);
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .couple-names {
+            font-family: var(--font-script);
+            font-size: 4.8rem;
+            color: var(--text-dark);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .couple-names span {
+            display: block;
+            font-family: var(--font-serif);
+            font-size: 2rem;
+            color: var(--accent-gold);
+            margin: 5px 0;
+            font-style: italic;
+        }
+
+        .wedding-date {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            color: var(--text-dark);
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            background-color: var(--accent-gold);
+            color: #ffffff;
+            text-decoration: none;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: 1px solid var(--accent-gold);
+            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-gold-dark);
+            border-color: var(--accent-gold-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(158, 123, 57, 0.4);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--accent-gold-dark);
+            border: 1px solid var(--accent-gold);
+            box-shadow: none;
+        }
+
+        .btn-outline:hover {
+            background-color: var(--accent-gold);
+            color: #ffffff;
+        }
+
+        /* General Section Styling */
+        section {
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .section-title {
+            font-family: var(--font-serif);
+            font-size: 2.8rem;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .section-divider {
+            width: 80px;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+            margin: 0 auto 30px auto;
+        }
+
+        .quote-section {
+            background-color: #f5efe6;
+            padding: 60px 20px;
+            font-family: var(--font-serif);
+            font-size: 1.4rem;
+            font-style: italic;
+            color: var(--text-muted);
+        }
+
+        /* Countdown Timer */
+        .countdown-section {
+            background: var(--bg-card);
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .countdown-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .countdown-box {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 12px;
+            min-width: 100px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+        }
+
+        .countdown-number {
+            font-family: var(--font-serif);
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--accent-gold-dark);
+            line-height: 1;
+        }
+
+        .countdown-label {
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-muted);
+            margin-top: 8px;
+        }
+
+        /* Locations Cards */
+        .location-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: var(--bg-card);
+            border-radius: 12px;
+            padding: 40px 30px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-icon {
+            font-size: 2.2rem;
+            color: var(--accent-gold);
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-family: var(--font-serif);
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .card-subtitle {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--accent-gold-dark);
+            margin-bottom: 15px;
+        }
+
+        .card-text {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+
+        /* Save the Date & Action Buttons */
+        .actions-section {
+            background-color: var(--bg-primary);
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        /* Modal RSVP */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .modal-content {
+            background: var(--bg-card);
+            padding: 40px;
+            border-radius: 12px;
+            max-width: 500px;
+            width: 100%;
+            position: relative;
+            border: 1px solid var(--accent-gold);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 1.8rem;
+            color: var(--text-muted);
+            cursor: pointer;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 0.85rem;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            background: var(--bg-primary);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--accent-gold);
+        }
+
+        /* Footer */
+        footer {
+            background-color: #22201f;
+            color: #d1ccc0;
+            padding: 40px 20px;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        footer .footer-script {
+            font-family: var(--font-script);
+            font-size: 2.5rem;
+            color: var(--accent-gold-light);
+            margin-bottom: 10px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .couple-names {
+                font-size: 3.5rem;
+            }
+            .wedding-date {
+                font-size: 1.4rem;
+            }
+            .hero-border {
+                padding: 35px 20px;
+            }
+            .countdown-box {
+                min-width: 75px;
+                padding: 12px;
+            }
+            .countdown-number {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="hero-border">
+            <p class="sub-heading">¡Nos casamos!</p>
+            <h1 class="couple-names">
+                Estela
+                <span>&</span>
+                Andrés
+            </h1>
+            <p class="wedding-date">3 DE JULIO DE 2027</p>
+            <a href="#detalles" class="btn">Ver Detalles</a>
+        </div>
+    </header>
+
+    <!-- FRASE / CITA -->
+    <div class="quote-section">
+        <div class="container">
+            <p>"El amor no consiste en mirarse el uno al otro, sino en mirar juntos en la misma dirección."</p>
+        </div>
+    </div>
+
+    <!-- CUENTA ATRÁS -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2 class="section-title">Cuenta Atrás</h2>
+            <div class="section-divider"></div>
+            <p style="color: var(--text-muted);">Contando los días para compartir nuestro gran día con vosotros</p>
+            
+            <div class="countdown-container">
+                <div class="countdown-box">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">Días</div>
+                </div>
+                <div class="countdown-box">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">Horas</div>
+                </div>
+                <div class="countdown-box">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">Minutos</div>
+                </div>
+                <div class="countdown-box">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">Segundos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DÓNDE Y CUÁNDO -->
+    <section id="detalles">
+        <div class="container">
+            <h2 class="section-title">Dónde & Cuándo</h2>
+            <div class="section-divider"></div>
+            <p style="color: var(--text-muted);">Apunta los lugares y horarios de nuestra celebración</p>
+
+            <div class="location-grid">
+                <!-- CEREMONIA -->
+                <div class="card">
+                    <i class="fa-solid fa-church card-icon"></i>
+                    <h3 class="card-title">La Ceremonia</h3>
+                    <p class="card-subtitle">Iglesia Nuestra Señora del Carmen</p>
+                    <p class="card-text">
+                        Acompañadnos a dar el "sí, quiero" en una ceremonia muy especial rodeados de nuestros seres queridos.
+                    </p>
+                    <a href="https://maps.google.com/?q=Iglesia+Nuestra+Señora+del+Carmen" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="fa-solid fa-location-dot"></i> Cómo Llegar
+                    </a>
+                </div>
+
+                <!-- BANQUETE -->
+                <div class="card">
+                    <i class="fa-solid fa-champagne-glasses card-icon"></i>
+                    <h3 class="card-title">El Banquete</h3>
+                    <p class="card-subtitle">Azahar Costa Celebraciones</p>
+                    <p class="card-text">
+                        Chiclana de la Frontera, Cádiz.<br>
+                        A continuación celebraremos por todo lo alto con un cóctel, cena y fiesta inolvidables.
+                    </p>
+                    <a href="https://maps.google.com/?q=Azahar+Costa+Celebraciones+Chiclana+Cádiz" target="_blank" rel="noopener" class="btn btn-outline">
+                        <i class="fa-solid fa-location-dot"></i> Cómo Llegar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCIONES E INTERACCIÓN -->
+    <section class="actions-section">
+        <div class="container">
+            <h2 class="section-title">¿Nos Acompañas?</h2>
+            <div class="section-divider"></div>
+            <p style="color: var(--text-muted);">Guarda la fecha en tu calendario o confírmanos tu asistencia</p>
+
+            <div class="action-buttons">
+                <button class="btn" onclick="openModal()">
+                    <i class="fa-solid fa-envelope"></i> Confirmar Asistencia
+                </button>
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Boda+Estela+y+Andrés&dates=20270703T120000Z/20270703T230000Z&details=¡Nos+casamos!+Celebración+en+Azahar+Costa+Celebraciones.&location=Azahar+Costa+Celebraciones" target="_blank" class="btn btn-outline">
+                    <i class="fa-solid fa-calendar-plus"></i> Añadir al Calendario
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL RSVP / FORMULARIO -->
+    <div class="modal" id="rsvpModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h3 class="card-title" style="margin-bottom: 5px;">Confirmar Asistencia</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px;">Por favor, confírmanos antes de la fecha límite.</p>
+            
+            <form id="rsvpForm" onsubmit="handleRSVP(event)">
+                <div class="form-group">
+                    <label for="name">Nombre y Apellidos:</label>
+                    <input type="text" id="name" class="form-control" placeholder="Ej. Juan Pérez" required>
+                </div>
+                <div class="form-group">
+                    <label for="attendance">¿Asistirás al evento?</label>
+                    <select id="attendance" class="form-control" required>
+                        <option value="Si">¡Sí, allí estaré!</option>
+                        <option value="No">Lamentablemente no podré ir</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="diet">Alérgenos / Restricciones Alimentarias:</label>
+                    <input type="text" id="diet" class="form-control" placeholder="Ej. Celíaco, Vegetariano, etc.">
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Enviar Confirmación</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <p class="footer-script">Estela & Andrés</p>
+        <p>3 de Julio de 2027 • Cádiz</p>
+    </footer>
+
+    <!-- JAVASCRIPT: Cuenta atrás y funciones interactiva -->
+    <script>
+        // Fecha del evento: 3 de Julio de 2027
+        const eventDate = new Date("July 3, 2027 12:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = eventDate - now;
+
+            if (distance < 0) {
+                document.getElementById("days").innerText = "00";
+                document.getElementById("hours").innerText = "00";
+                document.getElementById("minutes").innerText = "00";
+                document.getElementById("seconds").innerText = "00";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (100
